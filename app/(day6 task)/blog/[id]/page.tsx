@@ -1,4 +1,4 @@
-import { getPostById, getComments } from "@/lib/api";
+import { getPostById, getComments } from "@/lib/(day6 lib)/api";
 
 type Props = {
   params: { id: string };

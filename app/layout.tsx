@@ -31,7 +31,8 @@ export default function RootLayout({
         <header style={{ padding: "1rem", borderBottom: "1px solid #ccc" }}>
           <nav style={{ display: "flex", gap: "1rem" }}>
             <Link href="/">Home</Link>
-            <Link href="/blog">Blog</Link>
+            <Link href="/contact">Contact</Link>
+            <Link href="/messages">Messages</Link>
           </nav>
         </header>
         {children}

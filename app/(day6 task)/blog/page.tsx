@@ -1,6 +1,6 @@
 // app/blog/page.tsx
 import Link from "next/link";
-import { getPosts, Post } from "@/lib/api";
+import { getPosts, Post } from "@/lib/(day6 lib)/api";
 
 export default async function BlogPage() {
   const posts: Post[] = await getPosts();
