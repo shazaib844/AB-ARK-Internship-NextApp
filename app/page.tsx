@@ -7,17 +7,17 @@ export default function HomePage() {
       <p className="text-gray-500">
         Explore pages:{" "}
         <Link
-          href="/contact"
+          href="/notes"
           className="text-blue-500 hover:underline mx-2"
         >
-          Contact Page
+          All notes
         </Link>
         |
         <Link
-          href="/messages"
+          href="/notes/new"
           className="text-red-500 hover:underline mx-2"
         >
-          Messages Page
+          Create New Note
         </Link>
       </p>
     </main>

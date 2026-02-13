@@ -1,37 +1,9 @@
 [
   {
-    "id": "97a7c284-58c3-48e5-ba93-f07a10969e16",
-    "name": "Shazaib",
+    "id": "0a420d99-6e94-49b0-acb0-69ebe738fe49",
+    "name": "Shazaib Khan",
     "email": "shazaib844@gmail.com",
-    "message": "Hello from Shazaib",
-    "createdAt": "2026-02-12T05:57:35.523Z"
-  },
-  {
-    "id": "68999f4f-66aa-4953-b6c5-e6b096327091",
-    "name": "Amir ",
-    "email": "amir@email.com",
-    "message": "Hello from Amir",
-    "createdAt": "2026-02-12T06:06:04.708Z"
-  },
-  {
-    "id": "e4f593d1-ba6f-4fb9-819c-2bcd12b4514b",
-    "name": "Jacob",
-    "email": "jacob@gmail.com",
-    "message": "Hello from jacob",
-    "createdAt": "2026-02-12T07:02:53.284Z"
-  },
-  {
-    "id": "a65bb152-37a7-4e0d-8675-6a79eb1f618e",
-    "name": "Ameen",
-    "email": "Ameen@gmail.com",
-    "message": "Hello from ameen",
-    "createdAt": "2026-02-12T07:05:28.934Z"
-  },
-  {
-    "id": "c7bcd8f3-a88c-4958-87d0-001342c8de23",
-    "name": "Jasprit",
-    "email": "Jasprit@gmail.com",
-    "message": "Hello from Jasprit",
-    "createdAt": "2026-02-12T07:07:51.521Z"
+    "message": "hello",
+    "createdAt": "2026-02-12T10:40:48.199Z"
   }
 ]
