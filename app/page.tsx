@@ -1,3 +1,7 @@
-export default function Home() {
-  return <div>My first NEXTJS app</div>;
+export default async function NotesPage() {
+  return (
+    <div>
+      <h1>hello</h1>
+    </div>
+  );
 }
